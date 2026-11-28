@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="گرین پامپکین؛ مجله فارسی نقد، بررسی و تحلیل بازی‌های ویدئویی">
+  <title>GREEN PUMPKIN | مجله بازی‌های ویدئویی</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="صفحه اصلی گرین پامپکین">
+        <span class="brand-mark"><img src="assets/pumpkin-mascot.png" alt="ماسکات کدوحلوایی گرین پامپکین"></span>
+        <span class="brand-name">GREEN<span> PUMPKIN</span><small>GAMES · REVIEWS · CULTURE</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a class="active" href="#home">خانه</a>
+        <a href="#reviews">نقد و بررسی</a>
+        <a href="#features">مطالب ویژه</a>
+        <a href="#about">درباره ما</a>
+      </nav>
+      <button class="search-button" id="searchToggle" aria-label="جست‌وجو">⌕</button>
+    </div>
+    <div class="search-panel" id="searchPanel">
+      <div class="container search-inner">
+        <input id="searchInput" type="search" placeholder="نام بازی یا مقاله را جست‌وجو کن..." aria-label="جست‌وجو">
+        <span id="searchCount"></span>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> فراتر از یک بازی</div>
+        <p class="hero-kicker">GREEN PUMPKIN / EDITOR'S PICK</p>
+        <h1>بازی‌ها را<br><em>عمیق‌تر</em> تجربه کن.</h1>
+        <p class="hero-description">نقدهای بی‌پرده، تحلیل جهان‌ها و شخصیت‌ها، و کشف بازی‌هایی که ارزش تجربه کردن دارند.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#reviews">خواندن نقدها <b>←</b></a>
+          <a class="text-link" href="#features">مطالب منتخب</a>
+        </div>
+        <div class="hero-meta"><span class="live-dot"></span> یک مجله مستقل برای عاشقان بازی</div>
+      </div>
+      <a class="hero-art" href="#reviews" aria-label="رفتن به نقدهای منتخب">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1400&q=85" alt="فضای گیمینگ با نورهای رنگی">
+        <div class="hero-art-shade"></div>
+        <div class="hero-art-label"><span>01 / FEATURED</span><strong>جهان بازی‌ها، فراتر از صفحه نمایش</strong></div>
+        <div class="hero-stamp">PF<br><small>ISSUE 001</small></div>
+      </a>
+    </section>
+
+    <section class="ticker" aria-label="موضوعات مجله">
+      <div class="ticker-track"><span>GAME REVIEWS</span><i>✳</i><span>DEEP ANALYSIS</span><i>✳</i><span>INDIE GAMES</span><i>✳</i><span>GAMING CULTURE</span><i>✳</i><span>GAME REVIEWS</span><i>✳</i><span>DEEP ANALYSIS</span><i>✳</i></div>
+    </section>
+
+    <section class="section container" id="reviews">
+      <div class="section-heading">
+        <div><p class="section-kicker">THE LATEST</p><h2>آخرین <span>نقدها</span></h2></div>
+        <a class="view-all" href="#reviews">مشاهده همه <b>←</b></a>
+      </div>
+      <div class="filter-row" id="filterRow">
+        <button class="filter active" data-filter="all">همه مطالب</button>
+        <button class="filter" data-filter="review">نقد و بررسی</button>
+        <button class="filter" data-filter="analysis">تحلیل</button>
+        <button class="filter" data-filter="indie">بازی مستقل</button>
+      </div>
+      <div class="article-grid" id="articleGrid">
+        <article class="article-card" data-category="review" data-search="elden ring الدن رینگ نقد بررسی فرام سافتور">
+          <a class="card-image" href="elden-ring.html"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg" alt="تصویر رسمی بازی Elden Ring"><span class="score">9.5</span></a>
+          <div class="card-body"><div class="card-meta"><span>نقد و بررسی</span><time>۱۲ دقیقه مطالعه</time></div><h3><a href="elden-ring.html">Elden Ring؛ آزادی در دل یک کابوس باشکوه</a></h3><p>وقتی اکتشاف، مبارزه و روایت محیطی در کنار هم به تجربه‌ای فراموش‌نشدنی تبدیل می‌شوند.</p><a class="read-more" href="elden-ring.html">ادامه نقد <b>←</b></a></div>
+        </article>
+        <article class="article-card" data-category="analysis" data-search="papers please پیپر پلیز لوکاس پوپ تحلیل">
+          <a class="card-image" href="papers-please.html"><img src="https://cdn.akamai.steamstatic.com/steam/apps/239030/header.jpg" alt="تصویر رسمی بازی Papers, Please"><span class="score">9.0</span></a>
+          <div class="card-body"><div class="card-meta"><span>تحلیل</span><time>۸ دقیقه مطالعه</time></div><h3><a href="papers-please.html">Papers, Please؛ اخلاق پشت میز بازرسی</a></h3><p>چطور یک بازی ساده درباره بررسی مدارک، انتخاب‌های دشوار انسانی می‌سازد؟</p><a class="read-more" href="papers-please.html">ادامه تحلیل <b>←</b></a></div>
+        </article>
+        <article class="article-card" data-category="indie" data-search="obra dinn اوبرا دین بازی مستقل معما">
+          <a class="card-image" href="obra-dinn.html"><img src="https://cdn.akamai.steamstatic.com/steam/apps/653530/header.jpg" alt="تصویر رسمی بازی Return of the Obra Dinn"><span class="score">9.2</span></a>
+          <div class="card-body"><div class="card-meta"><span>بازی مستقل</span><time>۱۰ دقیقه مطالعه</time></div><h3><a href="obra-dinn.html">Return of the Obra Dinn؛ مرگ در قاب حقیقت</a></h3><p>یک معمای هوشمندانه که به‌جای پاسخ دادن، از تو می‌خواهد دقیق‌تر نگاه کنی.</p><a class="read-more" href="obra-dinn.html">ادامه مطلب <b>←</b></a></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>مطلبی با این عبارت پیدا نشد.</p>
+    </section>
+
+    <section class="feature-band" id="features">
+      <div class="container feature-inner">
+        <div class="feature-copy"><p class="section-kicker">BEYOND THE SCREEN</p><h2>هر بازی،<br><span>یک جهان برای کشف.</span></h2><p>از روایت‌های چندلایه تا طراحی مراحل و شخصیت‌هایی که فراموش نمی‌شوند؛ اینجا فقط درباره تمام کردن بازی‌ها حرف نمی‌زنیم، درباره فهمیدن آن‌ها می‌نویسیم.</p><a class="button button-outline" href="#reviews">کشف دنیای نقدها <b>←</b></a></div>
+        <div class="feature-visual"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><img class="feature-mascot" src="assets/pumpkin-mascot.png" alt="شخصیت کدوحلوایی گرین پامپکین"><span class="visual-note">THINK<br>PLAY<br>REPEAT</span></div>
+      </div>
+    </section>
+
+    <section class="section about-section container" id="about">
+      <div><p class="section-kicker">ABOUT GREEN PUMPKIN</p><h2>برای بازی کردن؛<br><span>و بیشتر از آن.</span></h2></div>
+      <div class="about-text"><p>گرین پامپکین یک مجله مستقل فارسی‌زبان درباره بازی‌های ویدئویی است. هدف ما انتشار نقدهایی صادقانه، تحلیل‌هایی دقیق و معرفی تجربه‌هایی است که شاید در میان هیاهوی بازی‌های بزرگ دیده نشوند.</p><a class="text-link" href="mailto:bynabajym@gmail.com">ارتباط با تحریریه: bynabajym@gmail.com <b>←</b></a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><a class="brand footer-brand" href="#"><span class="brand-mark"><img src="assets/pumpkin-mascot.png" alt="ماسکات گرین پامپکین"></span><span class="brand-name">GREEN<span> PUMPKIN</span><small>GAMES · REVIEWS · CULTURE</small></span></a><p>© 2026 GREEN PUMPKIN — تمام حقوق محفوظ است.</p><a href="mailto:bynabajym@gmail.com" class="back-top">bynabajym@gmail.com</a><a href="#home" class="back-top">بازگشت به بالا ↑</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
